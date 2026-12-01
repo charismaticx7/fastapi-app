@@ -12,10 +12,11 @@ router = APIRouter(prefix="/items", tags=["items"])
 
 
 class ItemIn(BaseModel):
+    """Pydantic model for incoming item creation requests."""
     name: str
     price: float
     is_offer: bool | None = None
-
+ 
 
 class ItemOut(ItemIn):
     id: int
