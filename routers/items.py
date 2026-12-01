@@ -1,3 +1,4 @@
+# Items router -manages item CRUD
 from fastapi import APIRouter, Depends, HTTPException, status
 from pydantic import BaseModel
 from sqlalchemy.orm import Session
