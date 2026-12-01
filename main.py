@@ -12,7 +12,7 @@ Base.metadata.create_all(bind=engine)
 
 @app.get("/")
 def read_root():
-    return {"hello": "git"}
+    return {"hello": "fastapi"}
 
 
 app.include_router(items.router)
