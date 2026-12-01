@@ -12,7 +12,7 @@ Base.metadata.create_all(bind=engine)
 
 @app.get("/")
 def read_root():
-    return {"hello": "from-compose"}
+    return {"hello": "git"}
 
 
 app.include_router(items.router)
