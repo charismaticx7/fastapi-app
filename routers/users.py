@@ -1,3 +1,4 @@
+# Users router — manages user CRUD
 from datetime import datetime
 from fastapi import APIRouter, Depends
 from pydantic import BaseModel
