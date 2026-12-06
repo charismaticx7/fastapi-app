@@ -2,4 +2,4 @@
 End of Lesson 6
 Round trip
 Edited via GitHub web UI
-Teammate: hello from the clone
+Teammate (original wins): hello from the clone
