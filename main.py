@@ -12,7 +12,7 @@ Base.metadata.create_all(bind=engine)
 
 @app.get("/")
 def read_root():
-    return {"hello": "fastapi"}
+    return {"hello": "branched"}
 
 @app.get("/health")
 def health():
