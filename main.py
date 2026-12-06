@@ -14,6 +14,9 @@ Base.metadata.create_all(bind=engine)
 def read_root():
     return {"hello": "fastapi"}
 
+@app.get("/health")
+def health():
+    return {"status": "ok"}
 
 app.include_router(items.router)
 app.include_router(users.router)
