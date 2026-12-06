@@ -17,6 +17,7 @@ def read_root():
 @app.get("/health")
 def health():
     return {"status": "ok"}
+"""Liveness probe — returns 200 if the app is up."""
 
 app.include_router(items.router)
 app.include_router(users.router)
